@@ -49,6 +49,10 @@ En/[Ja](index_ja.html)
 
   <div class="news-list">
     <div class="news-item">
+      <span class="news-date">2026.11.30</span>
+      <span>Received the <strong>Student Paper Award</strong> at PCSJ/IMPS 2026.</span>
+    </div>
+    <div class="news-item">
       <span class="news-date">2026.09.25</span>
       <span>Our paper was accepted to <strong>NeurIPS 2026</strong>.</span>
     </div>
@@ -56,11 +60,6 @@ En/[Ja](index_ja.html)
       <span class="news-date">2026.09.15</span>
       <span>Our paper was accepted to <strong>IEEE VCIP 2026</strong>.</span>
     </div>
-    <div class="news-item">
-      <span class="news-date">2026.08.06</span>
-      <span>I received the <strong>MIRU 2026 Interactive Presentation Award</strong>.</span>
-    </div>
-
   </div>
 </div>
 

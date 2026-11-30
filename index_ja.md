@@ -48,6 +48,10 @@ title: Yui Tatsumi / 巽 優衣
 
   <div class="news-list">
     <div class="news-item">
+      <span class="news-date">2026.11.30</span>
+      <span>PCSJ/IMPS 2026にて<strong>学生論文賞</strong>を受賞しました。</span>
+    </div>
+    <div class="news-item">
       <span class="news-date">2026.09.25</span>
       <span><strong>NeurIPS 2026</strong>に共著論文が採択されました。</span>
     </div>
@@ -55,11 +59,6 @@ title: Yui Tatsumi / 巽 優衣
       <span class="news-date">2026.09.15</span>
       <span><strong>IEEE VCIP 2026</strong>に論文が採択されました。</span>
     </div>
-    <div class="news-item">
-      <span class="news-date">2026.08.06</span>
-      <span>MIRU 2026 にて<strong>インタラクティブ発表賞</strong>を受賞しました。</span>
-    </div>
-
   </div>
 </div>
 
