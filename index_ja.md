@@ -280,6 +280,7 @@ title: Yui Tatsumi / 巽 優衣
 
 1. <a href="https://www.pcsj-imps.org/archive/2026awards.html">**PCSJ/IMPS 学生論文賞**</a>, 画像符号化シンポジウム/映像メディア処理シンポジウム(PCSJ/IMPS 2026), 2026年11月
 1. <a href="https://miru-committee.github.io/miru2026/author/award/">**MIRUインタラクティブ発表賞**</a>, 第29回画像の認識・理解シンポジウム(MIRU), 2026年8月
+1. **IEEE CT East Joint Japan Chapter ICCE Young Scientist Paper Award**, IEEE ICCE 2026, 2026年2月.
 1. <a href="https://www.ieee-gcce.org/2025/awards.html">**Oral Presentation Award**</a>, IEEE GCCE 2025, 2025年9月
 1. **情報通信学科賞**, 学部在学中の研究活動において優れた成果を収めた学生に授与。学科内で**上位5**％, 2025年3月
 1. <a href="https://www.ieee-gcce.org/2024/presentationawards.html">**Oral Presentation Award**</a>, IEEE GCCE 2024, 2024年10月

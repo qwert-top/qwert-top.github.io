@@ -289,6 +289,7 @@ En/[Ja](index_ja.html)
 
 1. <a href="https://www.pcsj-imps.org/archive/2026awards.html">**PCSJ/IMPS Student Paper Award**</a>, PCSJ/IMPS 2026, Nov. 2026
 1. <a href="https://miru-committee.github.io/miru2026/en/author/award/">**MIRU Interactive Presentation Award**</a>, MIRU 2026, Aug. 2026
+1. **IEEE CT East Joint Japan Chapter ICCE Young Scientist Paper Award**, IEEE ICCE 2026, Feb. 2026.
 1. <a href="https://www.ieee-gcce.org/2025/awards.html">**Oral Presentation Award**</a>, IEEE GCCE 2025, Sep. 2025
 1. **Dean's award** for students who have achieved excellence in research activities during their undergraduate years, **TOP 5%** in the Department of Communications and Computer Engineering, Waseda University, Mar. 2025
 1. <a href="https://www.ieee-gcce.org/2024/presentationawards.html">**Oral Presentation Award**</a>, IEEE GCCE 2024, Oct. 2024
