@@ -296,6 +296,8 @@ En/[Ja](index_ja.html)
 
 <h2 id="funding" class="section-heading">💰RESEARCH FUNDING</h2>
 
+- Waseda University Overseas Research Travel Grant Program for Graduate Students
+- Waseda University Grant for Special Research Projects (Project number: 2026R-021)
 - NICT (National Institute of Information and Communications Technology) - No.05101 "R&D on ultra-coverage Beyond 5G wireless communication and video coding standardization technologies through international collaboration (Japan-US-Australia)"
 
 <h2 id="skills" class="section-heading">✨SKILLS</h2>

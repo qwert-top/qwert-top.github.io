@@ -287,6 +287,8 @@ title: Yui Tatsumi / 巽 優衣
 
 <h2 id="funding" class="section-heading">💰研究助成</h2>
 
+- 早稲田大学大学院生海外派遣助成費
+- 早稲田大学特定課題研究助成費 (課題番号：2026R-021)
 - NICT（国立研究開発法人情報通信研究機構）- 採択番号05101「日米豪国際連携を通じた超カバレッジBeyond 5G無線通信・映像符号化標準化技術の研究開発」
 
 <h2 id="skills" class="section-heading">✨スキル</h2>
